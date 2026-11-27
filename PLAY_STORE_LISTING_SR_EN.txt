@@ -1,0 +1,19 @@
+GOOGLE PLAY STORE DRAFT — MAGIC BLOCKS
+
+App name: Magic Blocks: Build Your World
+Short description: Build a colorful block world, decorate it, and explore creations.
+
+Full description:
+Welcome to Magic Blocks! Create your own little world, place houses, shops, trees and blocks, and make the landscape your own.
+
+FEATURES
+• Build and decorate with colorful objects.
+• Explore your world and move your avatar.
+• Choose an avatar style.
+• Earn coins and collect a daily reward.
+• Save your world on your device.
+• Optional online room support using a separately hosted game server, with preset messages only.
+
+This is an early version. Online play requires a configured server and internet connection. Game progress in local mode is saved on the device.
+
+Before publishing: replace this description if features change; add screenshots, feature graphic, support email, privacy-policy URL, content rating, Data safety answers, target-audience declaration, and app access instructions. Do not claim live multiplayer until the server is deployed and tested.

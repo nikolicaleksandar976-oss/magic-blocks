@@ -1,0 +1,29 @@
+MAGIC BLOCKS — PRIVACY POLICY TEMPLATE
+
+IMPORTANT: This is a template, not a final legal policy. Before publishing, the owner must add a real contact email, the final hosting provider/location, retention periods, and verify the actual data flows. Do not submit this unchanged.
+
+App: Magic Blocks — Build Your World
+Developer: [ADD DEVELOPER / COMPANY NAME]
+Contact: [ADD SUPPORT EMAIL]
+Effective date: [ADD DATE]
+
+WHAT THE GAME STORES
+- On-device game progress (coins, avatar choice, position and placed blocks) is stored in the browser/app local storage.
+- If a player chooses the optional online mode, the multiplayer server receives a display name, approximate in-world position and building placements so other connected players can see them.
+- The current multiplayer prototype offers only a small set of preset messages; it does not provide unrestricted text chat.
+- The server may process basic connection/network information as part of hosting and security. The final hosting provider's logs and retention policy must be documented here.
+
+WHY DATA IS USED
+To save gameplay, synchronize the shared world, show other connected players, and keep the service working safely.
+
+SHARING AND RETENTION
+Online game data is visible to players connected to the same game server. The prototype stores shared building placements in a server-side state file. The operator must define deletion and backup schedules before public launch. No advertising or analytics SDK is included in this source package.
+
+CHILDREN
+Do not publish or market the game as directed to children until the developer has reviewed applicable child privacy, consent, Families policy, content rating, and advertising requirements. There is no ad SDK in this build.
+
+YOUR CHOICES
+Players can use local play without connecting to the optional multiplayer server. To request deletion of server-side information, contact [ADD SUPPORT EMAIL].
+
+CHANGES
+Updates to this policy will be posted at [ADD PUBLIC POLICY URL].
